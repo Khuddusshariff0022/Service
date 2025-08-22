@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickFix Home Services - Professional Appliance Repair</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h2 id="business-name">QuickFix Home Services</h2>
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Professional Home Appliance Repair Services</h1>
+                <p>Expert technicians providing fast, reliable, and affordable repair services for all your home appliances. Same-day service available!</p>
+                <div class="hero-buttons">
+                    <button class="btn btn--primary btn--lg" onclick="scrollToSection('contact')">
+                        <i class="fas fa-phone"></i>
+                        Book Now
+                    </button>
+                    <button class="btn btn--outline btn--lg" onclick="scrollToSection('services')">
+                        View Services
+                    </button>
+                </div>
+                <div class="hero-features">
+                    <div class="feature">
+                        <i class="fas fa-tools"></i>
+                        <span>Expert Technicians</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-clock"></i>
+                        <span>Same Day Service</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>100% Guarantee</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>We provide comprehensive repair and maintenance services for all types of home appliances</p>
+            </div>
+            <div class="services-grid" id="services-grid">
+                <!-- Services will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Why Choose Us?</h2>
+                    <p>With years of experience in home appliance repair, we are your trusted local service provider. Our certified technicians use genuine parts and provide transparent pricing.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-certificate"></i>
+                            <div>
+                                <h4>Certified Technicians</h4>
+                                <p>All our technicians are certified and experienced professionals</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-wrench"></i>
+                            <div>
+                                <h4>Genuine Parts</h4>
+                                <p>We use only genuine spare parts for all repairs</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <div>
+                                <h4>Transparent Pricing</h4>
+                                <p>No hidden charges, upfront pricing for all services</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Customers Say</h2>
+                <p>Don't just take our word for it - hear from our satisfied customers</p>
+            </div>
+            <div class="testimonials-grid" id="testimonials-grid">
+                <!-- Testimonials will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Book Your Service</h2>
+                <p>Fill out the form below and we'll get back to you within 30 minutes</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-form-container">
+                    <form id="booking-form" class="booking-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Full Name *</label>
+                                <input type="text" id="name" name="name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address *</label>
+                                <input type="email" id="email" name="email" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="service" class="form-label">Service Required *</label>
+                                <select id="service" name="service" class="form-control" required>
+                                    <option value="">Select a service</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date" class="form-label">Preferred Date</label>
+                                <input type="date" id="date" name="date" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="time" class="form-label">Preferred Time</label>
+                                <select id="time" name="time" class="form-control">
+                                    <option value="">Select time</option>
+                                    <option value="9:00 AM - 12:00 PM">Morning (9:00 AM - 12:00 PM)</option>
+                                    <option value="12:00 PM - 4:00 PM">Afternoon (12:00 PM - 4:00 PM)</option>
+                                    <option value="4:00 PM - 8:00 PM">Evening (4:00 PM - 8:00 PM)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Additional Details</label>
+                            <textarea id="message" name="message" class="form-control" rows="4" placeholder="Please describe the issue or any specific requirements..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full-width btn--lg">
+                            <i class="fas fa-calendar-plus"></i>
+                            Book Service Now
+                        </button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <h3>Contact Information</h3>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <strong>Phone</strong>
+                                <p id="contact-phone">+91-9876543210</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <p id="contact-email">info@quickfixhome.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Address</strong>
+                                <p id="contact-address">123 Service Street, Shimoga, Karnataka</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <strong>Business Hours</strong>
+                                <p id="contact-hours">Mon-Sat: 8AM-8PM, Sun: 10AM-6PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 id="footer-business-name">QuickFix Home Services</h3>
+                    <p>Your trusted partner for all home appliance repair needs. Professional, reliable, and affordable services.</p>
+                    <div class="social-links">
+                        <a href="#" id="facebook-link" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="#" id="instagram-link" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#" id="twitter-link" target="_blank"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Our Services</h4>
+                    <ul id="footer-services">
+                        <!-- Services will be populated by JavaScript -->
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-phone"></i> <span id="footer-phone">+91-9876543210</span></p>
+                        <p><i class="fas fa-envelope"></i> <span id="footer-email">info@quickfixhome.com</span></p>
+                        <p><i class="fas fa-map-marker-alt"></i> <span id="footer-address">Shimoga, Karnataka</span></p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 <span id="footer-bottom-name">QuickFix Home Services</span>. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="success-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-check-circle"></i> Booking Request Sent!</h3>
+                <button class="modal-close" onclick="closeModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Thank you for your booking request. Here are your details:</p>
+                <div id="booking-summary"></div>
+                <p>Choose how you'd like to send this information:</p>
+                <div class="modal-actions">
+                    <button id="whatsapp-btn" class="btn btn--primary">
+                        <i class="fab fa-whatsapp"></i> Send via WhatsApp
+                    </button>
+                    <button id="email-btn" class="btn btn--secondary">
+                        <i class="fas fa-envelope"></i> Send via Email
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
